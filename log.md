@@ -1,0 +1,193 @@
+# ESG Disclosure Wiki — Update Log
+
+## 2026-07-08 (afternoon batch)
+* **Duplicate check**: 31 new files appeared in `raw_sources/` since the
+  morning batch. Title/author/DOI-checked all 31 against the 16 sources
+  ingested so far (the morning batch's 4 Gold Standard chapters plus the
+  15+8 already in the wiki) — all 31 were confirmed genuinely new, none
+  duplicates under unfamiliar filenames (unlike the 2026-07-07 and
+  morning-2026-07-08 batches).
+* **Ingest**: Processed all 31 new files: 30 peer-reviewed/working-paper
+  academic sources (mostly 2022–2026, several still early-view/in-press)
+  and one professional-body practitioner magazine article (Mahmood 2025,
+  on IFRS S1/S2). Added a new `Practitioner Article` type value for the
+  latter — a standalone piece with no chapter structure, distinct from
+  the existing `Practitioner Guide` type. The 30 academic papers cluster
+  around several themes: CEO characteristics and ESG disclosure (CEO
+  power, narcissism, personality, family-firm CEO attributes — 5
+  sources), corporate governance and board diversity (gender diversity,
+  audit committees, CEO duality, foreign directors, family-firm
+  ownership, capital-provider ownership structure — 7 sources), the
+  ESG-financial-performance business case across new sectors and markets
+  (agri-food, banking, Vietnam manufacturing, Palestine/Jordan, BRICS —
+  9 sources), ESG data quality and ratings divergence (rating
+  disagreement and stock liquidity, "missing M scores," a bibliometric
+  view of credit ratings — 3 sources), greenwashing/controversy (energy-
+  sector controversy detection, BRICS green-signalling — 2 sources, one
+  shared with the business-case cluster), ESG in SMEs (signalling,
+  digital transformation, agricultural scoring methodology — 3 sources,
+  new topic), and the broader research landscape (an ISSB board member's
+  conceptual paper, two further bibliometric/literature reviews, a
+  textual-analysis methods paper — 4 sources).
+* **Synthesis**: Created two new `Topic` pages — [CEO Characteristics
+  and ESG
+  Disclosure](topics/ceo-characteristics-and-esg-disclosure.md) (the
+  first genuinely new topic cluster since the 2026-07-06 topic layer was
+  established) and [ESG in SMEs](topics/esg-in-smes.md) — and extended
+  six of the eleven existing topics with substantial new sections rather
+  than treating any as isolated additions: [ESG & Financial Performance:
+  the Business
+  Case](topics/esg-financial-performance-business-case.md) gained a
+  "the aggregate answer fragments once you disaggregate" section showing
+  pillar/sector/market-level effects diverge even as the headline
+  business case holds; [Corporate Governance & Board
+  Diversity](topics/corporate-governance-and-board-diversity.md) gained
+  a section showing governance-quality effects on ESG splinter into
+  heterogeneous, sometimes conflicting mechanisms once disaggregated
+  by attribute; [ESG Data Quality & Ratings
+  Divergence](topics/esg-data-quality-and-ratings-divergence.md) gained
+  evidence that rating disagreement can be informative (not just noisy)
+  to markets, plus a credit-ratings-specific bibliometric view;
+  [Greenwashing & Claims
+  Substantiation](topics/greenwashing-and-claims-substantiation.md)
+  gained firm-level (standardisation vs. volume) and market-level
+  (institutional governance quality) empirical tests of what
+  distinguishes credible disclosure from greenwashing, plus a CEO-level
+  psychological companion to Delmas & Burbano's driver framework;
+  [Mandatory ESG Disclosure
+  Regulation](topics/mandatory-esg-disclosure-regulation.md) gained the
+  standard-setter's own rationale (Barker) and a preparer-facing IFRS
+  S1/S2 compliance summary (Mahmood) bookending the existing empirical
+  mandate evidence; [ESG Disclosure Research
+  Landscape](topics/esg-disclosure-research-landscape.md) gained a
+  second bibliometric method, a measurement-methodology paper, and a
+  reporting-quality critique. Updated `academic_sources/index.md` with
+  new thematic categories (CEO characteristics; data quality; mandatory
+  reporting; research landscape; greenwashing/controversy; SMEs) rather
+  than only appending to the original four categories, since the new
+  batch's themes didn't map cleanly onto the original grouping. Updated
+  `guides/index.md`, `topics/index.md`, root `index.md`, and
+  `OKF_SCHEMA.md` to reflect the new counts (45 academic sources, 13
+  topics, 58 total ingested sources) and the new `Practitioner Article`
+  type.
+
+## 2026-07-08 (morning batch)
+* **Duplicate check**: Of the 24 files present in `raw_sources/`, 9 were
+  not new despite looking unfamiliar by filename: `1-s2.0-S1045235424000157-main.pdf`
+  (= Rogerson, Scarpa & Snelson-Powell 2024), `1-s2.0-S2590051X24000686-main.pdf`
+  (= Sundarasen et al. 2024), `1-s2.0-S2666791624000253-main.pdf` (=
+  Khamisu & Paluri 2024), `2006.16099v3.pdf` (= Duchini et al. 2022,
+  arXiv copy of the already-ingested paper), `rfac033.pdf` (= Berg,
+  Kölbel & Rigobon 2022), `s11142-021-09609-5.pdf` (= Christensen, Hail
+  & Leuz 2021), `s11142-021-09611-x.pdf` (= Downar et al. 2021),
+  `ssrn-2575912.pdf` (= Khan, Serafeim & Yoon 2016), and the "Strategic
+  Management Journal" Flammer PDF (= Flammer, Hong & Minor 2019). A
+  tenth file, "Introduction to sustainability reporting.pdf" (pp. 29–32),
+  was also confirmed by text comparison to be the exact source already
+  filed as `guides/gold-standard-sustainability-reporting-1-sustainability-context.md`
+  ("Chapter 1"), not new front matter. Extends the 2026-07-07 reminder
+  that filenames in `raw_sources/` are not reliable identifiers.
+* **Ingest**: Processed the 4 remaining genuinely new files, all further
+  chapters of the "Gold Standard Sustainability Reporting" guide:
+  Chapter 7 ("Software", pp. 82–83 — closing the guide's last known gap,
+  flagged since 2026-07-06), Chapter 10 ("Q&A for Reporters and
+  Non-Reporters", pp. 93–96), Chapter 11 ("Sustainability Report
+  Evaluation", pp. 97–103), and Appendix 1 ("The Usual Suspects", pp.
+  104–106). The guide is now fully ingested — all 9 numbered chapters
+  plus Appendix 1 — with no known content gaps remaining. No new `type`
+  values were needed.
+* **Synthesis**: Extended three existing `topics/` pages with the new
+  chapters rather than creating new ones — [Sustainability Reporting
+  Process](topics/sustainability-reporting-process.md) gained a
+  "Software" section and expanded its "Supplementary material" section
+  to cover Chapters 10 and 11 and Appendix 1; [Greenwashing & Claims
+  Substantiation](topics/greenwashing-and-claims-substantiation.md)
+  gained a concrete scoring rubric from Chapter 11 plus a simpler
+  front-line checklist from Chapter 10; [Materiality
+  Assessment](topics/materiality-assessment.md) gained Chapter 11's
+  materiality checklist and Appendix 1's sector-by-sector reference
+  list; [Mandatory ESG Disclosure
+  Regulation](topics/mandatory-esg-disclosure-regulation.md) gained
+  Chapter 10's practitioner-side mandate statistics and cost figures as
+  corroboration of the academic evidence already there.
+
+## 2026-07-07
+* **Correction**: The Gold Standard guide's process was described as
+  "five-phase" pending Chapter 1. With Chapters 1, 6, 8, and 9 now
+  ingested, corrected this to a **six-phase** core cycle (Context →
+  Prepare → Connect → Define → Monitor → Report), with Assurance
+  (numbered Chapter 8 in the source) understood as a step embedded
+  within the Report phase's timeline rather than a separate phase, and
+  Chapter 9 ("Additional Insights") understood as supplementary
+  appendix material outside the core cycle. Updated
+  `guides/gold-standard-sustainability-reporting.md`, `guides/index.md`,
+  and `topics/sustainability-reporting-process.md` accordingly.
+* **Synthesis**: Cross-referenced all 8 new sources into the existing
+  `topics/` layer rather than treating them as isolated additions —
+  e.g. [Eccles, Ioannou & Serafeim
+  (2014)](academic_sources/eccles-ioannou-serafeim-2014-corporate-sustainability-organizational-processes.md)
+  now supplies a mechanism-level explanation inside [ESG & Financial
+  Performance: the Business
+  Case](topics/esg-financial-performance-business-case.md); [LeBaron,
+  Lister & Dauvergne
+  (2017)](academic_sources/lebaron-lister-dauvergne-2017-ethical-audit-regime.md)
+  on ethical supply-chain audits was added to [Human Rights Due
+  Diligence](topics/human-rights-due-diligence.md) as the module's
+  primary Module 7 reading and cross-linked into both [Stakeholder
+  Engagement & Supply Chain
+  Accountability](topics/stakeholder-engagement-and-supply-chain-accountability.md)
+  and [Greenwashing & Claims
+  Substantiation](topics/greenwashing-and-claims-substantiation.md) (the
+  "verification mechanism can itself fail" angle, set against the new
+  Assurance chapter); [Duchini et al.
+  (2022)](academic_sources/duchini-et-al-2022-pay-transparency-gender-equality.md)
+  on the UK gender pay gap disclosure mandate was paired with Downar et
+  al.'s carbon-mandate study inside [Mandatory ESG Disclosure
+  Regulation](topics/mandatory-esg-disclosure-regulation.md); [Flammer,
+  Hong & Minor
+  (2019)](academic_sources/flammer-hong-minor-2019-csr-executive-compensation.md)
+  on CSR-linked executive pay was added to [Corporate Governance & Board
+  Diversity](topics/corporate-governance-and-board-diversity.md). No new
+  `Topic` pages were needed this batch — all 8 sources connected into
+  the existing 11.
+* **Ingest**: Processed 8 PDFs from `raw_sources/`: 4 academic papers
+  (Eccles/Ioannou/Serafeim 2014, Flammer/Hong/Minor 2019,
+  LeBaron/Lister/Dauvergne 2017, Duchini et al. 2022) and 4 chapters of
+  the "Gold Standard Sustainability Reporting" guide (Chapter 1
+  "Sustainability Context" — closing the gap flagged on 2026-07-06 —
+  plus Chapters 6 "Report", 8 "Assurance", and 9 "Additional Insights
+  for Reporters and Non-Reporters"). Note: `retrieve.pdf` and
+  `ssrn-2699610.pdf` were initially both suspected as new sources but
+  text-checking confirmed `ssrn-2699610.pdf` is the already-ingested
+  Friede/Busch/Bassen (2015) paper and `retrieve.pdf` is actually the
+  new Eccles/Ioannou/Serafeim (2014) paper — worth a reminder that
+  filenames in `raw_sources/` aren't reliable identifiers.
+* **Gap noted**: Chapter 7 of the Gold Standard guide (reporting
+  software, referenced within Chapter 6) is still not in `raw_sources/`
+  — now the guide's only remaining known content gap.
+
+## 2026-07-06
+* **Synthesis**: Built the `topics/` concept layer (11 pages) that
+  cross-references and synthesizes the source-layer files below, rather
+  than restating single-source summaries — e.g. [Circular
+  Economy](topics/circular-economy.md) pairs the Geissdoerfer and Bocken
+  papers, [Materiality Assessment](topics/materiality-assessment.md)
+  pairs the Khan/Serafeim/Yoon evidence with the Gold Standard guide's
+  Define phase. Added backlinks from every academic source and guide
+  chapter to its relevant topic page(s). Added `Topic` to the type
+  taxonomy. This was a correction: the first ingest pass only produced
+  source-layer pages and skipped the synthesis step the OKF/wiki pattern
+  calls for.
+* **Ingest**: Processed 15 PDFs from `raw_sources/` (11 academic papers +
+  4 chapters of the "Gold Standard Sustainability Reporting" practitioner
+  guide). Created `academic_sources/` (11 concept files + index) and
+  `guides/` (5 concept files + index). Established the type taxonomy:
+  `Academic Paper`, `Practitioner Guide`. Updated root `index.md` and
+  `OKF_SCHEMA.md` to reflect this first calibration batch.
+* **Gap noted**: Chapter 1 ("Sustainability Context") of the Gold Standard
+  guide was not among the ingested files — flagged in
+  `guides/gold-standard-sustainability-reporting.md` for a future ingest
+  pass.
+* **Initialization**: Created the OKF scaffold (`raw_sources/`,
+  `esg_disclosure_wiki/`, `OKF_SCHEMA.md`) for the ESG Disclosure course
+  module wiki. No sources ingested yet.
