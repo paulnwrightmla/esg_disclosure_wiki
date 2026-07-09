@@ -48,7 +48,12 @@ countries get there by different routes (a "Structured Codification"
 model of formal digital platforms in Italy vs. an "Agile Conversion"
 model repurposing existing tools in Pakistan), an example of
 equifinality worth flagging for students: the same reporting outcome,
-reached by genuinely different institutional paths.
+reached by genuinely different institutional paths. [Sun, Ran & Wang
+(2025)](../academic_sources/sun-ran-wang-2025-esg-performance-digital-transformation-china.md) in [ESG & Financial Performance: the Business
+Case](esg-financial-performance-business-case.md) runs the same two constructs in the opposite causal
+direction (ESG performance driving digital transformation) on large
+Chinese new-energy firms — worth pairing for a discussion of how
+firm-size context can flip which variable looks like the driver.
 
 # A sector-specific measurement tool
 

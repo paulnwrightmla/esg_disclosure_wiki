@@ -58,6 +58,26 @@ ratings, governance efficiency, and information asymmetry. Useful for
 showing students that rating divergence isn't confined to the
 equity-market-facing ESG scores this topic otherwise focuses on.
 
+# A firm-level accounting mechanism, and a crisis-conditions view (2026-07-09 batch)
+
+[Al Amosh (2025)](../academic_sources/al-amosh-2025-accounting-reporting-complexity-esg-disclosure.md) supplies a firm-level mechanism the rating-agency
+literature above doesn't reach: across 5,146 US firm-years, more complex
+financial reporting structures are associated with *less* ESG disclosure
+(especially environmental), via agency theory and information
+manipulation theory. Where Berg/Kölbel/Rigobon explain divergence
+*between* raters, Al Amosh explains why the underlying disclosure a
+rater is scoring might already be thin to begin with.
+
+[Atkins et al. (2023)](../academic_sources/atkins-et-al-2023-esg-metrics-covid-19-effectiveness.md) takes the question in a different direction —
+not why ratings diverge, but whether the metrics system holds up at all
+under crisis conditions. Interviews with 14 senior managers at six
+European listed companies found different "reactivity" responses (active
+conformity, passive conformity, active resistance) to ESG measurement
+during COVID-19, and argue the strict E/S/G separation should give way to
+a more holistic redesign — a measurement-design critique that
+complements rather than duplicates the scope/measurement/weight
+decomposition above.
+
 # Relevance
 
 This is the natural companion to any module segment that asks students to
@@ -71,7 +91,9 @@ to [ESG Disclosure Research Landscape](esg-disclosure-research-landscape.md) via
 
 # Citations
 
-[1] Berg, F., Kölbel, J.F. and Rigobon, R. (2022) 'Aggregate Confusion: The Divergence of ESG Ratings', Review of Finance, 26(6), pp. 1315–1344.
-[2] Cai, W., Sun, Y., Xu, C., Bai, M. and San, Z. (2026) 'The effect of ESG rating disagreement on stock liquidity: evidence from China', China Accounting and Finance Review. doi: 10.1108/CAFR-07-2024-0103.
-[3] Malhotra, P. and Malhotra, F. (2026) 'ESG and corporate governance in credit ratings: a bibliometric analysis', Parikalpana: Journal of Sustainability, Business and Social Innovation, 22(1). doi: 10.1108/PJSBSI-10-2025-0036.
-[4] Yadav, S., Samadhiya, A., Kumar, A., Luthra, S. and Pandey, K.K. (2025) 'Environmental, Social, and Governance (ESG) Reporting and Missing (M) Scores in the Industry 5.0 Era: Broadening Firms' and Investors' Decisions to Achieve Sustainable Development Goals', Sustainable Development. doi: 10.1002/sd.3306.
+[1] Al Amosh, H. (2025) 'Exploring the influence of accounting reporting complexity on ESG disclosure', Corporate Social Responsibility and Environmental Management, 32, pp. 5760–5778.
+[2] Atkins, J., Doni, F., Gasperini, A., Artuso, S., La Torre, I. and Sorrentino, L. (2023) 'Exploring the effectiveness of sustainability measurement: Which ESG metrics will survive COVID-19?', Journal of Business Ethics, 185, pp. 629–646.
+[3] Berg, F., Kölbel, J.F. and Rigobon, R. (2022) 'Aggregate Confusion: The Divergence of ESG Ratings', Review of Finance, 26(6), pp. 1315–1344.
+[4] Cai, W., Sun, Y., Xu, C., Bai, M. and San, Z. (2026) 'The effect of ESG rating disagreement on stock liquidity: evidence from China', China Accounting and Finance Review. doi: 10.1108/CAFR-07-2024-0103.
+[5] Malhotra, P. and Malhotra, F. (2026) 'ESG and corporate governance in credit ratings: a bibliometric analysis', Parikalpana: Journal of Sustainability, Business and Social Innovation, 22(1). doi: 10.1108/PJSBSI-10-2025-0036.
+[6] Yadav, S., Samadhiya, A., Kumar, A., Luthra, S. and Pandey, K.K. (2025) 'Environmental, Social, and Governance (ESG) Reporting and Missing (M) Scores in the Industry 5.0 Era: Broadening Firms' and Investors' Decisions to Achieve Sustainable Development Goals', Sustainable Development. doi: 10.1002/sd.3306.

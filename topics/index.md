@@ -28,6 +28,7 @@ material across sources — for single-source summaries, see
 * [Corporate Governance & Board Diversity](corporate-governance-and-board-diversity.md) - board composition, ownership structure, CSR-linked executive pay, and ESG/integrated reporting.
 * [CEO Characteristics and ESG Disclosure](ceo-characteristics-and-esg-disclosure.md) - how individual CEO power, narcissism, personality and tenure shape ESG disclosure, distinct from board-level structure.
 * [Greenwashing & Claims Substantiation](greenwashing-and-claims-substantiation.md) - drivers of greenwashing, what defensible claims require, and when the verification mechanism itself fails.
+* [ESG Accounting and the Accounting Profession](esg-accounting-and-the-accounting-profession.md) - sustainability/environmental/green accounting as a discipline, the accounting profession's evolving role, and what accounting-system properties do to ESG disclosure quality.
 
 # Process
 

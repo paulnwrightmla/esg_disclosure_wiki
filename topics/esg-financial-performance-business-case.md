@@ -85,6 +85,19 @@ inconsistent once broken down by pillar, sector, or market:
 * [Rossi (2026)](../academic_sources/rossi-2026-esg-engagement-sme-competitiveness.md) and [Emmanuel (2025)](../academic_sources/emmanuel-2025-future-management-sustainability-reporting-esg-integration.md) extend the business case to SMEs
   (see [ESG in SMEs](esg-in-smes.md)) and to management-reporting integration respectively.
 
+# A reversed-direction outcome: ESG performance driving digital transformation (2026-07-09 batch)
+
+[Sun, Ran & Wang (2025)](../academic_sources/sun-ran-wang-2025-esg-performance-digital-transformation-china.md) tests a non-financial outcome of ESG performance:
+using 2010–2023 panel data on Chinese A-listed new-energy firms, they find
+strong ESG performance significantly advances digital transformation,
+mediated by dynamic capabilities (absorptive, adaptive, innovative), more
+so in mature firms and supportive institutional environments. This is the
+mirror image of [Naseem et al. (2026)](../academic_sources/naseem-et-al-2026-digital-transformation-esg-reporting-smes.md) in [ESG in SMEs](esg-in-smes.md), which finds
+digital transformation driving ESG *reporting capacity* in Italian/
+Pakistani SMEs — same two constructs, opposite causal direction, opposite
+firm-size context. Useful for teaching that "ESG and digital
+transformation are related" is not a single, directional claim.
+
 # Relevance
 
 Anchor reading for Module 1 (The ESG Landscape & Business Case, Pillar 1).
@@ -113,3 +126,4 @@ flaw in any one study.
 [10] Rossi, M. (2026) 'Sustainability as a signal: ESG engagement as a market-facing capability for SME competitiveness', Competitiveness Review: An International Business Journal. doi: 10.1108/CR-01-2026-0039.
 [11] Salem, M.R.M. and Ghazali, M.F. (2026) 'ESG activities and bank risk-taking: The mediating role of liquidity creation and the moderating role of bank funding structure in ASEAN-5', Journal of Derivatives and Quantitative Studies. doi: 10.1108/JDQS-11-2025-0083.
 [12] Shaikh, I. (2022) 'Environmental, social, and governance (ESG) practice and firm performance: An international evidence', Journal of Business Economics and Management, 23(2), pp. 218–237.
+[13] Sun, J., Ran, L. and Wang, B. (2025) 'ESG performance and digital transformation: Evidence from Chinese A-listed companies', Sustainability, 17(18), 8517.

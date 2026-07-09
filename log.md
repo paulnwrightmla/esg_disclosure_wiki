@@ -1,5 +1,62 @@
 # ESG Disclosure Wiki — Update Log
 
+## 2026-07-09
+* **Duplicate check**: 14 files were present in `raw_sources/` beyond
+  the 58 already ingested (identified by file modification time —
+  everything dated 2026-07-08 22:17 or earlier was already processed).
+  `sustainability-15-06633-v3 (1).pdf` was an exact MD5 duplicate of
+  `sustainability-15-06633-v3.pdf` (same drop, two filenames) and was
+  skipped outright without opening. Of the remaining 13, `180752809X.pdf`
+  was confirmed by title/DOI check (`10.3846/jbem.2022.16202`) to be
+  [Shaikh (2022)](academic_sources/shaikh-2022-esg-practice-firm-performance-international.md), already ingested in the first batch — the third
+  batch running into the standing reminder that `raw_sources/` filenames
+  are not reliable identifiers.
+* **Ingest**: Processed the 12 genuinely new files, all academic papers
+  (2023–2026, one still early-2026). Unlike prior batches, this group
+  clustered tightly around a single new framing: ESG disclosure treated
+  specifically as an *accounting* problem — sustainability/environmental/
+  green accounting as an emerging discipline (Kumar & Kumar's conceptual
+  paradigm-shift paper; three independent literature reviews from
+  Handayani, Andika, and Nyakuwanika & Panicker, all converging on
+  jurisdictional inconsistency and standards fragmentation as the core
+  barrier), the accounting profession's own evolving role (Garefalakis
+  et al.'s chartered-accountants survey + bibliometric study), an
+  empirical accounting-systems mechanism (Al Amosh's finding that
+  accounting reporting complexity itself suppresses ESG disclosure), a
+  disruption-focused bibliometric view (Comoli, Tettamanzi & Murgolo),
+  and two sector-specific applications of "green"/sustainability
+  accounting outside the usual large-listed-firm setting (Camilleri on
+  hospitality, Sklavos et al. on municipal/urban governance). The
+  remaining three sources connected more naturally to existing topics:
+  Tsang, Frost & Cao (2023), a landmark general ESG-disclosure literature
+  review; Atkins et al. (2023), a qualitative study of ESG metric
+  effectiveness under COVID-19; and Sun, Ran & Wang (2025), finding ESG
+  performance drives digital transformation in large Chinese new-energy
+  firms — the reverse causal direction from Naseem et al.'s SME evidence
+  already in the wiki.
+* **Synthesis**: Created one new `Topic` page — [ESG Accounting and the
+  Accounting Profession](topics/esg-accounting-and-the-accounting-profession.md) — gathering the 9 accounting-cluster sources
+  (Al Amosh, Andika, Camilleri, Comoli/Tettamanzi/Murgolo, Garefalakis et
+  al., Handayani, Kumar & Kumar, Nyakuwanika & Panicker, Sklavos et al.),
+  the first new topic since the two added in the 2026-07-08 afternoon
+  batch. Extended three existing topics: [ESG Disclosure Research
+  Landscape](topics/esg-disclosure-research-landscape.md) gained Tsang, Frost & Cao's accounting-research-specific
+  literature review, cross-linked to the new accounting topic; [ESG Data
+  Quality & Ratings Divergence](topics/esg-data-quality-and-ratings-divergence.md) gained Al Amosh's firm-level
+  accounting-complexity mechanism (a companion to the topic's existing
+  rating-agency-level explanations) and Atkins et al.'s crisis-conditions
+  qualitative view of metric effectiveness; [ESG & Financial Performance:
+  the Business Case](topics/esg-financial-performance-business-case.md) gained Sun, Ran & Wang's reversed-direction
+  ESG-to-digital-transformation evidence, with a light cross-reference
+  added from [ESG in SMEs](topics/esg-in-smes.md)'s Naseem et al. section pointing to it as a
+  same-constructs/opposite-direction/opposite-context companion. Updated
+  `academic_sources/index.md` with a new "ESG accounting & the accounting
+  profession" category (plus additions to three existing categories),
+  `topics/index.md`, root `index.md`, and `OKF_SCHEMA.md` to reflect the
+  new counts (57 academic sources, 14 topics, 70 total ingested sources).
+  No new `type` values were needed — all 12 sources fit the existing
+  `Academic Paper` type.
+
 ## 2026-07-08 (afternoon batch)
 * **Duplicate check**: 31 new files appeared in `raw_sources/` since the
   morning batch. Title/author/DOI-checked all 31 against the 16 sources

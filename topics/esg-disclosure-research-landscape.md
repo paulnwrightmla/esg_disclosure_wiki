@@ -54,6 +54,21 @@ topics.
   Business Case](esg-financial-performance-business-case.md), which makes the same "quality/outcomes, not just quantity"
   point from a different angle.
 
+# A landmark accounting-research review (2026-07-09 batch)
+
+[Tsang, Frost & Cao (2023)](../academic_sources/tsang-frost-cao-2023-esg-disclosure-literature-review.md), published in a top accounting
+journal (The British Accounting Review), organises the ESG disclosure
+literature into motivations, consequences, disclosure-level
+characteristics, and user-level characteristics — a different, more
+accounting-research-specific cut than Khamisu & Paluri's TCCM framework
+or Pasko et al.'s citation-network method. It also gives sustained
+attention to ESG rating agencies as "information intermediaries," a
+framing that connects directly to [ESG Data Quality & Ratings
+Divergence](esg-data-quality-and-ratings-divergence.md). Read alongside the new [ESG Accounting and the Accounting
+Profession](esg-accounting-and-the-accounting-profession.md) topic, which gathers sources that treat ESG disclosure as
+specifically an accounting-systems and accounting-profession problem
+rather than a general disclosure-research one.
+
 # Relevance
 
 Best used as the Module-1-adjacent "here's the shape of the field"
@@ -72,3 +87,4 @@ in total across two topic pages.
 [3] Chopra, S.S., Senadheera, S.S., Dissanayake, P.D., Withana, P.A., Chib, R., Rhee, J.H. and Ok, Y.S. (2024) 'Navigating the Challenges of Environmental, Social, and Governance (ESG) Reporting: The Path to Broader Sustainable Development', Sustainability, 16(2), 606.
 [4] Khamisu, M.S. and Paluri, R.A. (2024) 'Emerging trends of environmental social and governance (ESG) disclosure research', Cleaner Production Letters, 7, 100079.
 [5] Pasko, O., Chen, F., Kuts, T., Sharko, I. and Ryzhikova, N. (2022) 'Sustainability reporting nexus to corporate governance in scholarly literature', Environmental Economics, 13(1), pp. 61–78.
+[6] Tsang, A., Frost, T. and Cao, H. (2023) 'Environmental, Social, and Governance (ESG) disclosure: A literature review', The British Accounting Review, 55, 101149.

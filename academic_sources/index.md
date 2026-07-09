@@ -5,6 +5,18 @@ module. Each source is scored for relevance and cross-linked to the
 practitioner guide and to the `topics/` synthesis layer where a
 theory/practice pairing or cross-source connection exists.
 
+# ESG accounting & the accounting profession
+
+* [Al Amosh (2025)](al-amosh-2025-accounting-reporting-complexity-esg-disclosure.md) - accounting reporting complexity reduces ESG (especially environmental) disclosure in US firms, via agency theory and information manipulation theory.
+* [Andika (2025)](andika-2025-esg-integration-financial-accounting-review.md) - narrative review of ESG's integration into financial accounting across standardisation, technology, sectoral and market-impact themes.
+* [Camilleri (2025)](camilleri-2025-restaurant-esg-sustainability-accounting.md) - sustainability accounting dimensions and standards (GRI, SASB, FLW) applied to responsible restaurant practices.
+* [Comoli, Tettamanzi & Murgolo (2023)](comoli-tettamanzi-murgolo-2023-esg-accounting-disruptions-slna.md) - Systematic Literature Network Analysis of ESG accounting research under disruption (COVID-19, climate, blockchain, energy crisis).
+* [Garefalakis et al. (2026)](garefalakis-et-al-2026-chartered-accountants-esg-corporate-sustainability.md) - survey + bibliometric study of chartered accountants' evolving role as ESG/sustainability-reporting gatekeepers.
+* [Handayani (2025)](handayani-2025-sustainable-accounting-esg-era-literature-review.md) - literature review on ESG integration into financial reporting in emerging economies; inconsistent adoption, environmental-indicator dominance.
+* [Kumar & Kumar (2025)](kumar-kumar-2025-integrating-esg-business-strategy-paradigm-shift.md) - conceptual paradigm-shift paper from traditional to sustainability accounting.
+* [Nyakuwanika & Panicker (2025)](nyakuwanika-panicker-2025-environmental-accounting-climate-change-slr.md) - systematic review of environmental accounting's role in climate change mitigation via ESG disclosure.
+* [Sklavos et al. (2025)](sklavos-et-al-2025-esg-green-accounting-sustainable-urbanism-bibliometric.md) - PRISMA bibliometric analysis of ESG strategies, green accounting and sustainable urban governance.
+
 # Business case, financial performance & materiality
 
 * [Eccles, Ioannou & Serafeim (2014)](eccles-ioannou-serafeim-2014-corporate-sustainability-organizational-processes.md) - matched-sample evidence that "high sustainability" firms develop distinct governance/stakeholder/measurement processes and outperform over the long term.
@@ -20,6 +32,7 @@ theory/practice pairing or cross-source connection exists.
 * [Nguyen & Nguyen (2026)](nguyen-nguyen-2026-enterprise-risk-management-esg-disclosure-firm-performance-vietnam.md) - ESG disclosure moderates the enterprise-risk-management/firm-performance relationship in Vietnam.
 * [Rossi (2026)](rossi-2026-esg-engagement-sme-competitiveness.md) - ESG engagement as a market-facing signalling capability for SME competitiveness.
 * [Emmanuel (2025)](emmanuel-2025-future-management-sustainability-reporting-esg-integration.md) - conceptual case for integrating ESG metrics into core management reporting.
+* [Sun, Ran & Wang (2025)](sun-ran-wang-2025-esg-performance-digital-transformation-china.md) - ESG performance drives digital transformation in Chinese new-energy A-listed firms, mediated by dynamic capabilities.
 
 # CEO characteristics & ESG disclosure
 
@@ -35,6 +48,7 @@ theory/practice pairing or cross-source connection exists.
 * [Yadav et al. (2025)](yadav-et-al-2025-esg-reporting-missing-m-scores-industry-5.md) - the "missing M scores" problem in ESG reporting and an Industry 5.0 fix.
 * [Cai et al. (2026)](cai-et-al-2026-esg-rating-disagreement-stock-liquidity-china.md) - ESG rating disagreement is positively associated with stock liquidity in China.
 * [Malhotra & Malhotra (2026)](malhotra-malhotra-2026-esg-corporate-governance-credit-ratings-bibliometric.md) - bibliometric mapping of the governance-ESG-credit-ratings literature.
+* [Atkins et al. (2023)](atkins-et-al-2023-esg-metrics-covid-19-effectiveness.md) - qualitative interview study on whether ESG metrics held up under COVID-19, and how firms reacted.
 
 # Mandatory reporting & disclosure regulation
 
@@ -49,6 +63,7 @@ theory/practice pairing or cross-source connection exists.
 * [Pasko et al. (2022)](pasko-et-al-2022-sustainability-reporting-corporate-governance-bibliometric.md) - CiteSpace bibliometric map of the sustainability-reporting/corporate-governance literature.
 * [Baier, Berninger & Kiesel (2020)](baier-berninger-kiesel-2020-esg-reporting-textual-analysis.md) - textual analysis of ESG content in annual reports.
 * [Chopra et al. (2024)](chopra-et-al-2024-navigating-challenges-esg-reporting-sustainable-development.md) - review of ESG reporting's challenges in supporting broader Sustainable Development.
+* [Tsang, Frost & Cao (2023)](tsang-frost-cao-2023-esg-disclosure-literature-review.md) - accounting-research literature review organising ESG disclosure scholarship by motivations, consequences, and disclosure/user characteristics.
 
 # Environmental / circular economy
 
