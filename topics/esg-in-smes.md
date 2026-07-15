@@ -76,7 +76,11 @@ ESG disclosure practice is only a large-cap-firm story. Good for a
 segment on adapting ESG measurement and reporting capacity-building to
 resource-constrained firms, and for previewing how CSRD's expanding
 scope will eventually put SMEs in the same disclosure position as the
-large firms most of this wiki's evidence describes.
+large firms most of this wiki's evidence describes. See also
+[Sustainability and Business Development in Emerging Economies](sustainability-and-business-development-in-emerging-economies.md) for a
+related but distinct resource-constraint problem — sustainable
+business development in developing economies more broadly, not only
+ESG-disclosure capacity for small firms.
 
 # Citations
 

@@ -1,5 +1,65 @@
 # ESG Disclosure Wiki — Update Log
 
+## 2026-07-14
+* **Duplicate check**: One new file, `978-3-030-88203-7.pdf`, appeared in
+  `raw_sources/` (file modification time 2026-07-14, five days after the
+  fifth batch's 2026-07-09 drop). Text-inspection confirmed it is a
+  genuinely new source: Caroline D. Ditlev-Simonsen's *A Guide to
+  Sustainable Corporate Responsibility: From Theory to Action*
+  (Palgrave Macmillan/Springer, 2022, open access under CC BY 4.0),
+  285 pages, 12 chapters — not present under any name in the wiki so far.
+* **Ingest**: Processed all 12 chapters as a new `Practitioner Guide`
+  (the wiki's second full-book ingest, after Gold Standard Sustainability
+  Reporting). Unlike the Gold Standard guide, this is a broad university
+  textbook rather than a narrow reporting-process handbook: it spans CSR
+  history and philosophy (Ch. 2), classical economic theory read against
+  sustainability (Ch. 3), the full UN/SDG framework landscape plus
+  certifications, climate-disclosure and reporting frameworks, and EU/
+  national transparency law (Ch. 4), a five-stage business-case maturity
+  model applied to four landmark scandals — Nike, Arthur Andersen, VW,
+  Rana Plaza (Ch. 5), circular economy business models (Ch. 6), a
+  six-step corporate sustainability strategy process (Ch. 7), stakeholder
+  management (Ch. 8), ESG investing and sustainable finance (Ch. 9),
+  anti-corruption (Ch. 10), sustainable business development in
+  Sub-Saharan Africa (Ch. 11), and a closing reflection on GDP,
+  happiness, and whether sustainable development is realistic (Ch. 12).
+  Each chapter was ingested as its own concept file (12 chapter pages
+  plus one parent guide page, all `type: Practitioner Guide`), following
+  the Gold Standard guide's established chapter-page convention.
+* **Synthesis**: Created five new `Topic` pages for domains this wiki had
+  no prior coverage of — [CSR Foundations: History, Ethics, and Economic
+  Theory](topics/csr-foundations-history-ethics-and-economic-theory.md) (UN institutional history, virtue/duty/utilitarian
+  ethics, the "founding" economists read against sustainability, and the
+  GDP critique), [Anti-Corruption](topics/anti-corruption.md) (the UN Global Compact/UNCAC
+  framework and why social norms, not just codes of conduct, determine
+  outcomes), [ESG Investing and Sustainable Finance](topics/esg-investing-and-sustainable-finance.md) (how ESG
+  scores are built and diverge on the investor side, the EU Taxonomy,
+  SRI strategies, and Norway's sovereign wealth fund as a worked
+  exclusion case), [Sustainability and Business Development in Emerging
+  Economies](topics/sustainability-and-business-development-in-emerging-economies.md) (aid effectiveness and five levers for sustainable
+  business development, Sub-Saharan Africa case), and [Corporate
+  Sustainability Strategy Implementation](topics/corporate-sustainability-strategy-implementation.md) (the Anchor-Map-Test-Launch-
+  Implement-Report cycle, distinct from the GRI reporting process
+  itself). Extended seven existing topics with material from this
+  source: [Circular Economy](topics/circular-economy.md) gained the butterfly diagram, the
+  R-hierarchy, and product-as-service company examples; [ESG &
+  Financial Performance: the Business Case](topics/esg-financial-performance-business-case.md) gained the five-stage
+  Ignore-to-Proact maturity model and the four scandal cases;
+  [Mandatory ESG Disclosure Regulation](topics/mandatory-esg-disclosure-regulation.md) and [Human Rights Due
+  Diligence](topics/human-rights-due-diligence.md) both gained the UN/OECD/EU institutional and legal
+  history underneath the mandates and due-diligence evidence they
+  already covered; [Stakeholder Engagement & Supply Chain
+  Accountability](topics/stakeholder-engagement-and-supply-chain-accountability.md) gained a fuller stakeholder taxonomy and the
+  Telenor/Lego-Greenpeace cases; [Materiality Assessment](topics/materiality-assessment.md) gained two
+  worked company examples (Unilever, Canon); and [Greenwashing & Claims
+  Substantiation](topics/greenwashing-and-claims-substantiation.md) gained the Volkswagen case as a claims-fabrication
+  (not just claims-exaggeration) example. Light cross-reference additions
+  were made to [ESG Data Quality & Ratings Divergence](topics/esg-data-quality-and-ratings-divergence.md) and [ESG in
+  SMEs](topics/esg-in-smes.md) pointing to the new topics. No new `type` values were needed
+  — the whole source fit the existing `Practitioner Guide` type. Updated
+  `guides/index.md`, `topics/index.md` (14 → 19 topics), root `index.md`,
+  and `OKF_SCHEMA.md` to reflect the new counts and this batch's history.
+
 ## 2026-07-09
 * **Duplicate check**: 14 files were present in `raw_sources/` beyond
   the 58 already ingested (identified by file modification time —

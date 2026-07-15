@@ -87,7 +87,12 @@ weight) for explaining *why* two ratings diverge rather than just noting
 that they do. Connects to [Khamisu & Paluri (2024)](../academic_sources/khamisu-paluri-2024-esg-disclosure-research-trends.md), whose broader literature review
 also names data-quality/measurement issues as a live research theme, and
 to [ESG Disclosure Research Landscape](esg-disclosure-research-landscape.md) via the two bibliometric sources
-(Malhotra & Malhotra here; Pasko et al. there).
+(Malhotra & Malhotra here; Pasko et al. there). See also [ESG Investing
+and Sustainable Finance](esg-investing-and-sustainable-finance.md) for the investor-side version of the same
+problem: how the major rating providers (MSCI, Bloomberg, Morningstar,
+RobecoSAM) actually construct scores, and a real-world case (Volkswagen
+scoring well pre-scandal) of divergence and unreliability meeting in
+practice.
 
 # Citations
 

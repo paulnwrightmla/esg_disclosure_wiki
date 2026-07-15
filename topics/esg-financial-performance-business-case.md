@@ -3,7 +3,7 @@ type: Topic
 title: "ESG & Financial Performance: the Business Case"
 description: What the aggregate evidence says about whether ESG performance pays off financially, and how materiality refines that answer.
 tags: [financial-performance, business-case, materiality, esg-ratings, governance]
-timestamp: 2026-07-07T00:00:00Z
+timestamp: 2026-07-14T00:00:00Z
 ---
 
 # The concept
@@ -98,6 +98,27 @@ Pakistani SMEs — same two constructs, opposite causal direction, opposite
 firm-size context. Useful for teaching that "ESG and digital
 transformation are related" is not a single, directional claim.
 
+# Why companies act: a maturity model and four scandal cases
+
+[Ditlev-Simonsen's business-case chapter](../guides/sustainable-corporate-responsibility-guide-5-business-case.md) supplies the reputational-risk
+mechanism underneath the statistical evidence above: a five-stage model
+(Ignore → React → Defend → Accommodate → Proact, combining Wilson 1975
+and Zadek 2004) applied to four landmark scandals — Nike's 1990s
+sweatshop crisis, Arthur Andersen's Enron-linked collapse, Volkswagen's
+2015 emissions-cheating scandal, and the 2013 Rana Plaza factory
+collapse. The mechanism connecting scandal to financial performance is
+concrete: intangible assets rose from ~17% to ~88% of average S&P 500
+market value between 1975–2020, and roughly half of the ~20% of market
+cap attributed to reputation is linked specifically to corporate
+responsibility performance — meaning sustainability failures now hit
+valuation directly. Neutralization theory (Sykes & Matza, 1957) is
+offered as the psychological mechanism explaining why insiders (at
+Andersen, at VW) rationalize ongoing misconduct rather than escalate it
+internally. The VW case is a direct bridge to [Greenwashing & Claims
+Substantiation](greenwashing-and-claims-substantiation.md) — a company that scored well across ESG raters (see [ESG
+Investing and Sustainable Finance](esg-investing-and-sustainable-finance.md)) right up until the fraud was
+exposed.
+
 # Relevance
 
 Anchor reading for Module 1 (The ESG Landscape & Business Case, Pillar 1).
@@ -118,12 +139,13 @@ flaw in any one study.
 [2] Awwad, B.S., Jadallah, N.I. and Braendle, U.C. (2026) 'Unpacking the link between ESG disclosure and firm performance in emerging economies', Journal of Business and Socio-economic Development. doi: 10.1108/JBSED-11-2025-0556.
 [3] Conca, L., Manta, F., Morrone, D. and Toma, P. (2021) 'The impact of direct environmental, social, and governance reporting: Empirical evidence in European-listed companies in the agri-food sector', Business Strategy and the Environment, 30(2), pp. 1080–1093.
 [4] David, L.K., Wang, J., Luo, M. and Cisse, I.I. (2025) 'Green signaling or greenwashing? ESG disclosure, firm performance and capital allocation in BRICS equity markets', Journal of Capital Markets Studies, 9(2), pp. 169–190.
-[5] Eccles, R.G., Ioannou, I. and Serafeim, G. (2014) 'The Impact of Corporate Sustainability on Organizational Processes and Performance', Management Science, 60(11), pp. 2835–2857.
-[6] Emmanuel, A.A. (2025) 'The future of management reporting and sustainability reporting: Integrating ESG metrics for strategic decision-making', World Journal of Advanced Research and Reviews, 25(2), pp. 748–761.
-[7] Friede, G., Busch, T. and Bassen, A. (2015) 'ESG and financial performance: aggregated evidence from more than 2000 empirical studies', Journal of Sustainable Finance & Investment, 5(4), pp. 210–233.
-[8] Khan, M., Serafeim, G. and Yoon, A. (2016) 'Corporate Sustainability: First Evidence on Materiality', Harvard Business School Working Paper.
-[9] Nguyen, T.A. and Nguyen, T.L. (2026) 'Enterprise risk management, ESG disclosure and firm performance: evidence from the manufacturing sector in Vietnam', Journal of International Economics and Management. doi: 10.1108/JIEM-05-2025-0034.
-[10] Rossi, M. (2026) 'Sustainability as a signal: ESG engagement as a market-facing capability for SME competitiveness', Competitiveness Review: An International Business Journal. doi: 10.1108/CR-01-2026-0039.
-[11] Salem, M.R.M. and Ghazali, M.F. (2026) 'ESG activities and bank risk-taking: The mediating role of liquidity creation and the moderating role of bank funding structure in ASEAN-5', Journal of Derivatives and Quantitative Studies. doi: 10.1108/JDQS-11-2025-0083.
-[12] Shaikh, I. (2022) 'Environmental, social, and governance (ESG) practice and firm performance: An international evidence', Journal of Business Economics and Management, 23(2), pp. 218–237.
-[13] Sun, J., Ran, L. and Wang, B. (2025) 'ESG performance and digital transformation: Evidence from Chinese A-listed companies', Sustainability, 17(18), 8517.
+[5] Ditlev-Simonsen, C.D. (2022) 'The Business Case for Sustainability', in *A Guide to Sustainable Corporate Responsibility: From Theory to Action*. Cham: Springer/Palgrave Macmillan, pp. 103–128.
+[6] Eccles, R.G., Ioannou, I. and Serafeim, G. (2014) 'The Impact of Corporate Sustainability on Organizational Processes and Performance', Management Science, 60(11), pp. 2835–2857.
+[7] Emmanuel, A.A. (2025) 'The future of management reporting and sustainability reporting: Integrating ESG metrics for strategic decision-making', World Journal of Advanced Research and Reviews, 25(2), pp. 748–761.
+[8] Friede, G., Busch, T. and Bassen, A. (2015) 'ESG and financial performance: aggregated evidence from more than 2000 empirical studies', Journal of Sustainable Finance & Investment, 5(4), pp. 210–233.
+[9] Khan, M., Serafeim, G. and Yoon, A. (2016) 'Corporate Sustainability: First Evidence on Materiality', Harvard Business School Working Paper.
+[10] Nguyen, T.A. and Nguyen, T.L. (2026) 'Enterprise risk management, ESG disclosure and firm performance: evidence from the manufacturing sector in Vietnam', Journal of International Economics and Management. doi: 10.1108/JIEM-05-2025-0034.
+[11] Rossi, M. (2026) 'Sustainability as a signal: ESG engagement as a market-facing capability for SME competitiveness', Competitiveness Review: An International Business Journal. doi: 10.1108/CR-01-2026-0039.
+[12] Salem, M.R.M. and Ghazali, M.F. (2026) 'ESG activities and bank risk-taking: The mediating role of liquidity creation and the moderating role of bank funding structure in ASEAN-5', Journal of Derivatives and Quantitative Studies. doi: 10.1108/JDQS-11-2025-0083.
+[13] Shaikh, I. (2022) 'Environmental, social, and governance (ESG) practice and firm performance: An international evidence', Journal of Business Economics and Management, 23(2), pp. 218–237.
+[14] Sun, J., Ran, L. and Wang, B. (2025) 'ESG performance and digital transformation: Evidence from Chinese A-listed companies', Sustainability, 17(18), 8517.

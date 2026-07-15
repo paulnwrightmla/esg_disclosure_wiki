@@ -3,7 +3,7 @@ type: Topic
 title: Materiality Assessment
 description: Why the distinction between financially material and immaterial sustainability issues matters, in both the academic evidence and the practical reporting process.
 tags: [materiality, esg-ratings, gri, reporting-process, report-evaluation, sector-benchmarking]
-timestamp: 2026-07-08T00:00:00Z
+timestamp: 2026-07-14T00:00:00Z
 ---
 
 # The concept
@@ -41,7 +41,10 @@ from a one-off exercise into a scorable checklist: does the report draw
 on stakeholder engagement undertaken specifically for it, are material
 topics appropriately prioritised, does completeness cover both direct
 and value-chain impacts. It's the closest this wiki gets to an applied
-rubric students could run against a real report.
+rubric students could run against a real report — the same chapter
+does double duty as [Greenwashing & Claims
+Substantiation](greenwashing-and-claims-substantiation.md)'s rubric for scoring claim quality, not just
+topic selection.
 
 [Appendix 1: The Usual Suspects](../guides/gold-standard-sustainability-reporting-appendix-1-usual-suspects.md) supplies the opposite end of the
 process — a sector-by-sector reference list of commonly material topics
@@ -53,6 +56,20 @@ prioritising labour standards and human rights vs. Europe/North America
 prioritising carbon emissions) as evidence that "usual suspects" still
 need local validation.
 
+# Two worked company examples of the matrix in use
+
+[Ditlev-Simonsen's step-by-step strategy chapter](../guides/sustainable-corporate-responsibility-guide-7-strategy-model.md) supplies two live
+materiality matrices that make the theory concrete: Unilever places
+climate change as high-high (highly relevant to both society and a
+business positioned to act on it) but talent/development as
+high-business/low-society; Canon places SDG #14 (Life Below Water) as
+low-low but SDG #9 (Industry, Innovation, Infrastructure) as high-high,
+reflecting its core semiconductor/automation business. These sit inside
+a broader six-step corporate strategy process — see [Corporate
+Sustainability Strategy Implementation](corporate-sustainability-strategy-implementation.md) — where the materiality
+matrix is Step 2 (Map), feeding into goal-setting and eventually
+reporting.
+
 # Relevance
 
 Together these give a genuine theory-then-practice pairing: Khan/
@@ -62,11 +79,20 @@ how to *check* it was done well, and Appendix 1 gives students a
 concrete, sector-differentiated starting point. Also connects to the
 double-materiality framing in [ESG–Financial Performance / Business
 Case](esg-financial-performance-business-case.md) and to [Mandatory ESG Disclosure Regulation](mandatory-esg-disclosure-regulation.md), which discusses
-materiality standards as a regulatory design choice.
+materiality standards as a regulatory design choice, and to [Corporate
+Sustainability Strategy Implementation](corporate-sustainability-strategy-implementation.md) for the Unilever/Canon
+worked examples and the wider strategy process materiality sits inside.
+The Define phase also supplies the reporting-boundary machinery behind
+[Stakeholder Engagement & Supply Chain
+Accountability](stakeholder-engagement-and-supply-chain-accountability.md) — that topic's supply-chain
+boundary-setting question is this one's materiality-prioritisation
+question applied to *where* an impact sits, not just *which* impact
+counts.
 
 # Citations
 
-[1] Gbangbola, K. and Lawler, N. (2020) 'Define', in Gold Standard Sustainability Reporting: A Step by Step Guide to Producing Sustainability Reports. Abingdon: Taylor & Francis Group, pp. 59–65.
-[2] Gbangbola, K. and Lawler, N. (2020) 'Appendix 1: The usual suspects – an idea of material topics and challenges for organisations in different sectors', in Gold Standard Sustainability Reporting: A Step by Step Guide to Producing Sustainability Reports. Abingdon: Taylor & Francis Group, pp. 104–106.
-[3] Gbangbola, K. and Lawler, N. (2020) 'Sustainability report evaluation', in Gold Standard Sustainability Reporting: A Step by Step Guide to Producing Sustainability Reports. Abingdon: Taylor & Francis Group, pp. 97–103.
-[4] Khan, M., Serafeim, G. and Yoon, A. (2016) 'Corporate Sustainability: First Evidence on Materiality', Harvard Business School Working Paper.
+[1] Ditlev-Simonsen, C.D. (2022) 'Strategy to Approach Sustainability in Companies: A Step by Step Model', in *A Guide to Sustainable Corporate Responsibility: From Theory to Action*. Cham: Springer/Palgrave Macmillan, pp. 149–162.
+[2] Gbangbola, K. and Lawler, N. (2020) 'Define', in Gold Standard Sustainability Reporting: A Step by Step Guide to Producing Sustainability Reports. Abingdon: Taylor & Francis Group, pp. 59–65.
+[3] Gbangbola, K. and Lawler, N. (2020) 'Appendix 1: The usual suspects – an idea of material topics and challenges for organisations in different sectors', in Gold Standard Sustainability Reporting: A Step by Step Guide to Producing Sustainability Reports. Abingdon: Taylor & Francis Group, pp. 104–106.
+[4] Gbangbola, K. and Lawler, N. (2020) 'Sustainability report evaluation', in Gold Standard Sustainability Reporting: A Step by Step Guide to Producing Sustainability Reports. Abingdon: Taylor & Francis Group, pp. 97–103.
+[5] Khan, M., Serafeim, G. and Yoon, A. (2016) 'Corporate Sustainability: First Evidence on Materiality', Harvard Business School Working Paper.

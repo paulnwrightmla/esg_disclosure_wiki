@@ -3,7 +3,7 @@ type: Topic
 title: Mandatory ESG Disclosure Regulation
 description: What economic theory and empirical evidence say about the effects of mandating ESG/CSR disclosure, including two concrete cases -- carbon and gender pay -- where a disclosure-only mandate changed real behaviour.
 tags: [mandatory-reporting, regulation, csr, ghg-emissions, environmental, social, gender-equality]
-timestamp: 2026-07-08T00:00:00Z
+timestamp: 2026-07-14T00:00:00Z
 ---
 
 # The concept
@@ -87,6 +87,27 @@ IFRS S1/S2 compliance is mandatory "for all organizations" should be
 qualified in class against the reality that adoption is set
 jurisdiction-by-jurisdiction, not globally mandatory by default.
 
+# The pre-history: voluntary UN frameworks and the reporting-framework landscape
+
+[Ditlev-Simonsen's Key Tools chapter](../guides/sustainable-corporate-responsibility-guide-4-key-tools-and-sdgs.md) supplies the institutional
+history and framework landscape underneath the mandates above: the
+voluntary UN Global Compact (2000, 10 principles, 12,452 member
+companies) and Millennium Development Goals as direct antecedents to
+the 2015 SDGs; the GHG Protocol's Scope 1/2/3 accounting standard
+(2001, developed by WRI/WBCSD) as the dominant corporate carbon-
+accounting framework Downar et al.'s UK mandate study assumes as
+background; and the consolidation trajectory of reporting frameworks
+themselves — IIRC + SASB merging into the Value Reporting Foundation
+(2021), then CDP/CDSB/GRI/VRF being folded again under the new
+International Sustainability Standards Board (ISSB, announced November
+2021), the direct forerunner of the IFRS S1/S2 standards [Mahmood
+(2025)](../guides/mahmood-2025-esg-reporting-and-disclosure.md) describes. It also traces EU disclosure law's own history —
+the 2014 Non-Financial Reporting Directive (NFRD, ~11,700 companies)
+through the April 2021 proposal for the Corporate Sustainability
+Reporting Directive (CSRD, extending to ~50,000 companies with
+mandatory auditing) that Christensen, Hail & Leuz's framework and the
+empirical mandate studies above are written just ahead of.
+
 # Relevance
 
 Core reading for Module 3 (Global Compliance & Mandatory Rules, Pillar 1)
@@ -105,7 +126,8 @@ preparer's compliance checklist on the other.
 
 [1] Barker, R. (2025) 'Corporate sustainability reporting', Journal of Accounting and Public Policy, 49, 107280.
 [2] Christensen, H.B., Hail, L. and Leuz, C. (2021) 'Mandatory CSR and sustainability reporting: economic analysis and literature review', Review of Accounting Studies, 26, pp. 1176–1248.
-[3] Downar, B., Ernstberger, J., Reichelstein, S., Schwenen, S. and Zaklan, A. (2021) 'The impact of carbon disclosure mandates on emissions and financial operating performance', Review of Accounting Studies, 26, pp. 1137–1175.
-[4] Duchini, E., Simion, Ş., Turrell, A. and Blundell, J. (2022) 'Pay Transparency and Gender Equality', arXiv:2006.16099 [econ.GN].
-[5] Gbangbola, K. and Lawler, N. (2020) 'Q&A for reporters and non-reporters', in Gold Standard Sustainability Reporting: A Step by Step Guide to Producing Sustainability Reports. Abingdon: Taylor & Francis Group, pp. 93–96.
-[6] Mahmood, M. (2025) 'ESG Reporting and Disclosure', ICMA's Chartered Management Accountant, Nov–Dec 2025.
+[3] Ditlev-Simonsen, C.D. (2022) 'Key Tools for Social- and Environmental Performance, and the UN Sustainable Development Goals (SDGs)', in *A Guide to Sustainable Corporate Responsibility: From Theory to Action*. Cham: Springer/Palgrave Macmillan, pp. 61–101.
+[4] Downar, B., Ernstberger, J., Reichelstein, S., Schwenen, S. and Zaklan, A. (2021) 'The impact of carbon disclosure mandates on emissions and financial operating performance', Review of Accounting Studies, 26, pp. 1137–1175.
+[5] Duchini, E., Simion, Ş., Turrell, A. and Blundell, J. (2022) 'Pay Transparency and Gender Equality', arXiv:2006.16099 [econ.GN].
+[6] Gbangbola, K. and Lawler, N. (2020) 'Q&A for reporters and non-reporters', in Gold Standard Sustainability Reporting: A Step by Step Guide to Producing Sustainability Reports. Abingdon: Taylor & Francis Group, pp. 93–96.
+[7] Mahmood, M. (2025) 'ESG Reporting and Disclosure', ICMA's Chartered Management Accountant, Nov–Dec 2025.
