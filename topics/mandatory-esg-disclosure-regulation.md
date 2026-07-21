@@ -3,7 +3,7 @@ type: Topic
 title: Mandatory ESG Disclosure Regulation
 description: What economic theory and empirical evidence say about the effects of mandating ESG/CSR disclosure, including two concrete cases -- carbon and gender pay -- where a disclosure-only mandate changed real behaviour.
 tags: [mandatory-reporting, regulation, csr, ghg-emissions, environmental, social, gender-equality]
-timestamp: 2026-07-14T00:00:00Z
+timestamp: 2026-07-17T18:00:00Z
 ---
 
 # The concept
@@ -120,7 +120,18 @@ greenwashing — and to the [Gold Standard guide's critique of the IIRC
 Framework](../guides/gold-standard-sustainability-reporting-9-additional-insights.md) for lacking any comparable checking/assurance requirement of
 its own. Barker and Mahmood together bookend the empirical mandate
 evidence with the standard-setter's rationale on one side and the
-preparer's compliance checklist on the other.
+preparer's compliance checklist on the other. Downar et al.'s carbon
+mandate case now has a dedicated companion topic — see [Carbon
+Disclosure & Performance](carbon-disclosure-and-performance.md) (2026-07-17) — for the voluntary-disclosure
+literature testing the same carbon/ESG-disclosure relationship without
+a mandate in place. That topic's [Yan, Luo & Nuhu
+(2026)](../academic_sources/yan-luo-nuhu-2026-stock-exchange-esg-disclosure-carbon-mitigation.md) (2026-07-17, second batch) sits between the two: stock
+exchange *endorsement* of ESG disclosure guidance is not a government
+mandate, but behaves like one institutionally, causing real carbon
+mitigation especially where formal regulation (of the kind Downar et
+al. and Duchini et al. test directly) is weak or absent — a "soft
+mandate" mechanism worth teaching alongside this topic's hard-mandate
+evidence.
 
 # Citations
 
@@ -131,3 +142,4 @@ preparer's compliance checklist on the other.
 [5] Duchini, E., Simion, Ş., Turrell, A. and Blundell, J. (2022) 'Pay Transparency and Gender Equality', arXiv:2006.16099 [econ.GN].
 [6] Gbangbola, K. and Lawler, N. (2020) 'Q&A for reporters and non-reporters', in Gold Standard Sustainability Reporting: A Step by Step Guide to Producing Sustainability Reports. Abingdon: Taylor & Francis Group, pp. 93–96.
 [7] Mahmood, M. (2025) 'ESG Reporting and Disclosure', ICMA's Chartered Management Accountant, Nov–Dec 2025.
+[8] Yan, J., Luo, L. and Nuhu, N. (2026) 'Stock exchange ESG disclosure guidance and corporate carbon mitigation: international evidence', Business Strategy and the Environment. doi: 10.1002/bse.70787.

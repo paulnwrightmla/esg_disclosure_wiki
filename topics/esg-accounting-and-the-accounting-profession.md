@@ -3,7 +3,7 @@ type: Topic
 title: ESG Accounting and the Accounting Profession
 description: ESG disclosure treated as an accounting problem specifically -- sustainability/environmental/green accounting as an emerging discipline, the accounting profession's evolving role, and what accounting-system properties (complexity, standardisation, crisis reactivity) do to ESG disclosure quality.
 tags: [sustainability-accounting, environmental-accounting, accounting-profession, standardisation, bibliometric]
-timestamp: 2026-07-09T00:00:00Z
+timestamp: 2026-07-17T20:00:00Z
 ---
 
 # The concept
@@ -85,6 +85,27 @@ green-accounting frameworks, originally built for corporate risk
 management, are now being adapted to city-level sustainability
 reporting and decision-making.
 
+# The audit/assurance frontier (2026-07-17 batch)
+
+[Appelbaum, Duan, Hu & Sun (2023)](../academic_sources/appelbaum-et-al-2023-double-materiality-audit-assurance.md)
+extends this topic's "who produces and checks the numbers" question from
+preparers (Garefalakis et al.'s chartered accountants) to *auditors*: a
+practitioner roadmap arguing external auditors will increasingly need to
+extend financial-statement materiality practice into a "double
+materiality audit" spanning both financial and ESG data. It diagnoses
+the same standardisation problem this topic's three literature reviews
+(Handayani; Andika; Nyakuwanika & Panicker) converge on — no single
+dominant ESG framework (GRI, SASB, TCFD, IIRC, CDP) — but from the
+assurance side specifically: only 58% of top sustainably-managed
+companies voluntarily seek external ESG assurance, and Big 4 firms
+assure a small share of U.S. companies relative to their international
+assurance activity. Read alongside Al Amosh's finding that accounting
+complexity itself suppresses ESG disclosure, this paper supplies the
+audit-profession's proposed answer to a related but distinct question:
+not just whether complexity suppresses disclosure, but whether anyone
+is positioned to verify the disclosure that does get made. Full writeup
+in [Materiality Assessment](materiality-assessment.md), its primary fit.
+
 # Relevance
 
 Fills a gap the wiki previously lacked: treating ESG disclosure as an
@@ -102,10 +123,11 @@ up as the unresolved problem.
 
 [1] Al Amosh, H. (2025) 'Exploring the influence of accounting reporting complexity on ESG disclosure', Corporate Social Responsibility and Environmental Management, 32, pp. 5760–5778.
 [2] Andika, C. (2025) 'ESG integration in financial accounting: Comparative evidence and policy implications', Sinergi International Journal of Accounting & Taxation, 3(3), pp. 181–194.
-[3] Camilleri, M.A. (2025) 'Sustainability accounting and disclosures of responsible restaurant practices in environmental, social and governance (ESG) reports', International Journal of Hospitality Management, 126, 104051.
-[4] Comoli, M., Tettamanzi, P. and Murgolo, M. (2023) 'Accounting for "ESG" under disruptions: A systematic literature network analysis', Sustainability, 15(8), 6633.
-[5] Garefalakis, A., Despoina, K., Angelaki, E., Papademetriou, C. and Passas, I. (2026) 'Navigating ESG challenges: The role of chartered accountants in corporate sustainability', Risks, 14(3), 47.
-[6] Handayani, N. (2025) 'Sustainable accounting in the ESG era: A literature review on the integration of environmental, social, and governance aspects in financial reporting', COUNT: Journal of Accounting, Business and Management, 2(4), pp. 218–227.
-[7] Kumar, S. and Kumar, A. (2025) 'Integrating ESG into business strategy: A paradigm shift from traditional accounting to sustainability accounting', International Journal of Recent Trends in Multidisciplinary Research, 5(3), pp. 112–116.
-[8] Nyakuwanika, M. and Panicker, M. (2025) 'The role of environmental accounting in mitigating climate change: ESG disclosures and effective reporting—A systematic literature review', Journal of Risk and Financial Management, 18(9), 480.
-[9] Sklavos, G., Zournatzidou, G., Ragazou, K., Spinthiropoulos, K. and Sariannidis, N. (2025) 'Next-generation urbanism: ESG strategies, green accounting, and the future of sustainable city governance—A PRISMA-guided bibliometric analysis', Urban Science, 9(7), 261.
+[3] Appelbaum, D., Duan, H.K., Hu, H. and Sun, T. (2023) 'The Double Materiality Audit: Assurance of ESG Disclosure'. Available at: https://ssrn.com/abstract=4367032.
+[4] Camilleri, M.A. (2025) 'Sustainability accounting and disclosures of responsible restaurant practices in environmental, social and governance (ESG) reports', International Journal of Hospitality Management, 126, 104051.
+[5] Comoli, M., Tettamanzi, P. and Murgolo, M. (2023) 'Accounting for "ESG" under disruptions: A systematic literature network analysis', Sustainability, 15(8), 6633.
+[6] Garefalakis, A., Despoina, K., Angelaki, E., Papademetriou, C. and Passas, I. (2026) 'Navigating ESG challenges: The role of chartered accountants in corporate sustainability', Risks, 14(3), 47.
+[7] Handayani, N. (2025) 'Sustainable accounting in the ESG era: A literature review on the integration of environmental, social, and governance aspects in financial reporting', COUNT: Journal of Accounting, Business and Management, 2(4), pp. 218–227.
+[8] Kumar, S. and Kumar, A. (2025) 'Integrating ESG into business strategy: A paradigm shift from traditional accounting to sustainability accounting', International Journal of Recent Trends in Multidisciplinary Research, 5(3), pp. 112–116.
+[9] Nyakuwanika, M. and Panicker, M. (2025) 'The role of environmental accounting in mitigating climate change: ESG disclosures and effective reporting—A systematic literature review', Journal of Risk and Financial Management, 18(9), 480.
+[10] Sklavos, G., Zournatzidou, G., Ragazou, K., Spinthiropoulos, K. and Sariannidis, N. (2025) 'Next-generation urbanism: ESG strategies, green accounting, and the future of sustainable city governance—A PRISMA-guided bibliometric analysis', Urban Science, 9(7), 261.

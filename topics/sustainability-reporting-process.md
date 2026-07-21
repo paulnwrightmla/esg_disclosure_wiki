@@ -3,7 +3,7 @@ type: Topic
 title: Sustainability Reporting Process (GRI-based)
 description: The end-to-end practical process for producing a GRI-based sustainability report, from framing and team assembly through writing, assurance, evaluation, and publication.
 tags: [sustainability-reporting, gri, reporting-process, practitioner-guide, assurance, integrated-reporting, report-evaluation]
-timestamp: 2026-07-08T00:00:00Z
+timestamp: 2026-07-17T18:00:00Z
 ---
 
 # The concept
@@ -92,6 +92,15 @@ counterpoint to the Gold Standard guide's GRI-anchored process — see
 also [Mandatory ESG Disclosure Regulation](mandatory-esg-disclosure-regulation.md) for the fuller IFRS S1/S2
 discussion.
 
+[Lindgren, Klungseth & Andersen (2026)](../academic_sources/lindgren-klungseth-andersen-2026-double-materiality-performance-esrs.md) (2026-07-17 batch) gives the
+ESRS-specific analogue to the Gold Standard guide's own process: a
+practitioner-survey-based flowchart of the ESRS reporting process, with
+an explicit link from the double materiality assessment into a firm's
+performance measurement and management cycle. Full writeup in
+[Materiality Assessment](materiality-assessment.md); useful here as a comparison case for how a
+CSRD-mandated process differs structurally from the GRI-voluntary
+process this topic otherwise describes.
+
 # Relevance
 
 This is the connective tissue across the whole programme rather than a
@@ -104,4 +113,5 @@ itself hasn't been ingested into this wiki yet.
 
 [1] Emmanuel, A.A. (2025) 'The future of management reporting and sustainability reporting: Integrating ESG metrics for strategic decision-making', World Journal of Advanced Research and Reviews, 25(2), pp. 748–761.
 [2] Gbangbola, K. and Lawler, N. (2020) Gold Standard Sustainability Reporting: A Step by Step Guide to Producing Sustainability Reports. Abingdon: Taylor & Francis Group.
-[3] Mahmood, M. (2025) 'ESG Reporting and Disclosure', ICMA's Chartered Management Accountant, Nov–Dec 2025.
+[3] Lindgren, J.K., Klungseth, N.J. and Andersen, B.S. (2026) 'From double materiality to performance: conceptualizing reporting under the European Sustainability Reporting Standards', Business Strategy and the Environment. doi: 10.1002/bse.70714.
+[4] Mahmood, M. (2025) 'ESG Reporting and Disclosure', ICMA's Chartered Management Accountant, Nov–Dec 2025.

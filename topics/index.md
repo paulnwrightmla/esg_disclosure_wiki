@@ -19,6 +19,7 @@ material across sources — for single-source summaries, see
 # Environmental
 
 * [Circular Economy](circular-economy.md) - concept and applied design/business-model strategies.
+* [Carbon Disclosure & Performance](carbon-disclosure-and-performance.md) - whether voluntary carbon disclosure tracks actual carbon performance, and when it diverges into greenwashing. `emerging`
 
 # Social
 

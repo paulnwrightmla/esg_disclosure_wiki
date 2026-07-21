@@ -3,7 +3,7 @@ type: Topic
 title: ESG Data Quality & Ratings Divergence
 description: Why different ESG rating agencies score the same company differently, and what that implies for using ratings as a teaching or decision tool.
 tags: [esg-ratings, data-quality, disclosure, governance]
-timestamp: 2026-07-06T00:00:00Z
+timestamp: 2026-07-17T00:00:00Z
 ---
 
 # The concept
@@ -78,6 +78,24 @@ a more holistic redesign — a measurement-design critique that
 complements rather than duplicates the scope/measurement/weight
 decomposition above.
 
+# A capability-based alternative to disclosure-based scoring (2026-07-17 batch)
+
+[Ragazou et al. (2025)](../academic_sources/ragazou-et-al-2025-esg-human-capital-fuzzy-ahp-marcos.md) proposes a concrete methodological fix in the
+direction Yadav et al. gesture toward: a hybrid Fuzzy AHP-MARCOS
+multi-criteria model that weights *internal capability* indicators
+(workforce development, diversity, inclusion) alongside conventional
+environmental and governance criteria, applied to 50 European energy
+companies. The headline finding is structural, not just technical —
+firms that invest in internal capability outperform firms that
+optimise for disclosure-based compliance, and re-scoring with
+capability indicators reshuffles conventional ESG rankings enough to
+expose "superficial adherence" at some firms. This is the same
+disclosure-vs-substance gap Berg/Kölbel/Rigobon's rater-effect and
+Yadav et al.'s missing-M-scores critique both point at, but approached
+from the scoring-methodology side rather than the diagnosis side —
+useful for showing students what an actual proposed fix looks like,
+not just the problem.
+
 # Relevance
 
 This is the natural companion to any module segment that asks students to
@@ -101,4 +119,5 @@ practice.
 [3] Berg, F., Kölbel, J.F. and Rigobon, R. (2022) 'Aggregate Confusion: The Divergence of ESG Ratings', Review of Finance, 26(6), pp. 1315–1344.
 [4] Cai, W., Sun, Y., Xu, C., Bai, M. and San, Z. (2026) 'The effect of ESG rating disagreement on stock liquidity: evidence from China', China Accounting and Finance Review. doi: 10.1108/CAFR-07-2024-0103.
 [5] Malhotra, P. and Malhotra, F. (2026) 'ESG and corporate governance in credit ratings: a bibliometric analysis', Parikalpana: Journal of Sustainability, Business and Social Innovation, 22(1). doi: 10.1108/PJSBSI-10-2025-0036.
-[6] Yadav, S., Samadhiya, A., Kumar, A., Luthra, S. and Pandey, K.K. (2025) 'Environmental, Social, and Governance (ESG) Reporting and Missing (M) Scores in the Industry 5.0 Era: Broadening Firms' and Investors' Decisions to Achieve Sustainable Development Goals', Sustainable Development. doi: 10.1002/sd.3306.
+[6] Ragazou, K., Zournatzidou, G., Sklavos, G., Staikouras, C. and Sariannidis, N. (2025) 'Future-proofing the workforce: A fuzzy AHP-MARCOS model for evaluating green and digital reskilling in the ESG era', Journal of Environmental Management, 396, 128146.
+[7] Yadav, S., Samadhiya, A., Kumar, A., Luthra, S. and Pandey, K.K. (2025) 'Environmental, Social, and Governance (ESG) Reporting and Missing (M) Scores in the Industry 5.0 Era: Broadening Firms' and Investors' Decisions to Achieve Sustainable Development Goals', Sustainable Development. doi: 10.1002/sd.3306.

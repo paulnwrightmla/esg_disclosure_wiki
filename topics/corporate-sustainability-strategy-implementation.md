@@ -3,7 +3,7 @@ type: Topic
 title: Corporate Sustainability Strategy Implementation
 description: A practitioner six-step process (Anchor, Map, Test, Launch, Implement, Report) for building a corporate sustainability program, distinct from the GRI-based reporting process, using Kotter's change model and tying implementation to performance-bonus systems.
 tags: [sustainability-strategy, change-management, materiality, implementation]
-timestamp: 2026-07-14T00:00:00Z
+timestamp: 2026-07-17T20:00:00Z
 ---
 
 # The concept
@@ -56,6 +56,29 @@ dissonance is presented as a common, underweighted reason
 sustainability programs stall at the Launch/Implement stage even after
 a good plan exists (Ditlev-Simonsen, 2009).
 
+# The leadership-behaviour gap, with survey evidence (2026-07-17 batch)
+
+This topic's "authentic leadership" claim above has so far rested on
+Ditlev-Simonsen's chapter alone, illustrated with a single anecdotal
+case (the private-jet-flying executive). [Alhazemi
+(2025)](../academic_sources/alhazemi-2025-esg-social-sustainability-metrics-sem-pls.md)
+supplies the topic's first survey-based empirical support for the
+underlying claim that leadership behaviour drives implementation
+outcomes: SEM-PLS analysis of 871 respondents finds ethical leadership
+and good governance directly improve employee wellbeing, diversity,
+inclusiveness, and community engagement — the specific *Implement*-stage
+outcomes the six-step model's Kotter-based change process is meant to
+produce, now with individual-respondent evidence rather than a single
+worked case. The paper's explicit SDG mapping (SDG 3, 8, and 16) also
+gives the Map step's SDG-benchmarking exercise a concrete example of
+which SDGs a leadership-and-governance-driven implementation effort
+plausibly moves. Read together, Ditlev-Simonsen's chapter supplies the
+process (*how* a sustainability programme gets built, step by step) and
+Alhazemi supplies survey evidence on *what leadership behaviour*
+produces the social outcomes that process is meant to deliver — the
+same theory-then-practice pairing this wiki uses elsewhere, but here
+for implementation specifically rather than reporting or business case.
+
 # Relevance
 
 Gives this wiki an implementation-focused counterpart to the
@@ -63,8 +86,14 @@ reporting-focused [Sustainability Reporting Process
 (GRI-based)](sustainability-reporting-process.md) topic — useful as the backbone for an applied module
 activity (e.g. "design a sustainability strategy for a given company"),
 with [Materiality Assessment](materiality-assessment.md) supplying the deeper theoretical
-grounding for the Map step.
+grounding for the Map step. Alhazemi (2026-07-17 batch) gives the
+Implement step its first empirical, survey-based companion, and connects
+this topic to [Corporate Governance & Board
+Diversity](corporate-governance-and-board-diversity.md)'s workforce-level
+diversity evidence via a leadership-behaviour mechanism distinct from
+board composition or ownership structure.
 
 # Citations
 
-[1] Ditlev-Simonsen, C.D. (2022) 'Strategy to Approach Sustainability in Companies: A Step by Step Model', in *A Guide to Sustainable Corporate Responsibility: From Theory to Action*. Cham: Springer/Palgrave Macmillan, pp. 149–162.
+[1] Alhazemi, A. (2025) 'Integrating ESG Framework with Social Sustainability Metrics: A Dual SEM-PLS Formative-Reflective Model Perspective', Sustainability, 17, 2566.
+[2] Ditlev-Simonsen, C.D. (2022) 'Strategy to Approach Sustainability in Companies: A Step by Step Model', in *A Guide to Sustainable Corporate Responsibility: From Theory to Action*. Cham: Springer/Palgrave Macmillan, pp. 149–162.
