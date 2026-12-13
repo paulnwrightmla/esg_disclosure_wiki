@@ -1,5 +1,15 @@
 # ESG Disclosure Wiki — Update Log
 
+## 2026-12-13
+* **Housekeeping**: Added a root `README.md`. Copied `OKF_SCHEMA.md`
+  into the repository root (it previously lived only one level up, at
+  the local project root, so the links to it from `index.md` were
+  broken on GitHub) and turned the references to it in `index.md` into
+  links. Added `activities/index.md` and linked it, plus the knowledge
+  graph, from the root `index.md`. Removed the duplicate copy of the
+  knowledge graph from `topics/graphify-out/`; the single copy now
+  lives in `outputs/graphify-out/`.
+
 ## 2026-07-17 (fifth batch)
 * **Continuing the drop**: Same 55-file drop as the previous four
   batches, and the last of it — this batch closes out `raw_sources/`
