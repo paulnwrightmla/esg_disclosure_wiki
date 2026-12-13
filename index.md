@@ -11,6 +11,8 @@ This is the root index for the ESG Disclosure course module wiki.
 * [Topics](topics/index.md) - 20 synthesized concept pages that cross-reference and connect the sources below. Start here.
 * [Academic Sources](academic_sources/index.md) - 108 peer-reviewed/working papers underpinning the module (business case, CEO characteristics, materiality, data quality, mandatory reporting, carbon disclosure & performance, circular economy, social, governance, greenwashing, SMEs, ESG accounting & the accounting profession).
 * [Practitioner Guides](guides/index.md) - the "Gold Standard Sustainability Reporting" GRI-based guide (all 11 chapters + Appendix 1) and "A Guide to Sustainable Corporate Responsibility: From Theory to Action" (all 12 chapters), both fully ingested, plus one standalone `Practitioner Article` on IFRS S1/S2.
+* [Learner Activities](activities/index.md) - 2 learner-facing activities built on the wiki: a summative business-case learning path (Module 1) and a formative greenwashing scoring exercise that uses the knowledge graph.
+* [Knowledge Graph](outputs/graphify-out/graph.html) - interactive graph of the topic pages and the papers they cite, with a text summary in [GRAPH_REPORT.md](outputs/graphify-out/GRAPH_REPORT.md). Built 2026-07-15 from 19 topics and 79 papers, so it predates the latest topic and sources.
 
 **Status:** Eleven ingest batches complete — 15 PDFs (2026-07-06), a
 further 8 PDFs (2026-07-07), 4 more guide chapters (2026-07-08 morning),
@@ -58,11 +60,11 @@ remaining 10 files, finding one further internal duplicate pair
 genuinely new sources — see `log.md`. `raw_sources/` is now fully
 processed; 0 files remain unprocessed. The type taxonomy (`Academic
 Paper`, `Practitioner Guide`, `Topic`, `Practitioner Article`) has held
-steady in shape across all eleven batches — see `OKF_SCHEMA.md` at the
-project root for the full conventions and what's still provisional
+steady in shape across all eleven batches — see [OKF_SCHEMA.md](OKF_SCHEMA.md)
+for the full conventions and what's still provisional
 (e.g. no `Pillar`/`Module`/`Resource` concepts yet, since the course's
 own module-map document and official standards documents haven't been
 ingested into `raw_sources/`).
 
-See `OKF_SCHEMA.md` at the project root for the conventions this wiki
+See [OKF_SCHEMA.md](OKF_SCHEMA.md) for the conventions this wiki
 follows.
