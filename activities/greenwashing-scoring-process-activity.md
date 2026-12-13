@@ -7,7 +7,7 @@
 
 ## What you're doing
 
-You've been given a knowledge graph built from the ESG course materials (guides + topic readings). It maps 95 concepts — academic research, practitioner guidance, standards, and governance ideas — and how they connect.
+You've been given a knowledge graph built from the ESG course materials (guides + topic readings). It maps 218 nodes (108 academic papers, 47 topic and practitioner-guide pages, and 63 shared concepts such as standards, theories and governance ideas) joined by 776 connections in 10 communities.
 
 Your task: use the graph to **design a scoring process for evaluating whether a sustainability report shows signs of greenwashing** — and then test it on a real report.
 
@@ -17,12 +17,14 @@ This is not an essay task. The point is to demonstrate that you understand *why*
 
 ## Resources provided
 
+All three files are in `outputs/graphify-out/`.
+
 - `graph.html` — interactive visualization of the graph. Click nodes to explore connections.
 - `GRAPH_REPORT.md` — text summary: most-connected nodes, cross-community bridges, community groupings.
 - `graph.json` — the raw graph data.
-- Access to run `graphify query "<question>"` and `graphify explain "<node name>"` yourself, to interrogate the graph directly.
+- Access to run `graphify query "<question>"` and `graphify explain "<node name>"` yourself (add `--graph outputs/graphify-out/graph.json`), to interrogate the graph directly.
 
-Start with the `Greenwashing & Claims Substantiation` node — it's the most connected bridge point in the graph, linking academic evidence, practitioner guidance (the Gold Standard Guide), standards/regulation, and governance/accountability. Use it as your entry point, then follow the edges outward.
+Start with the `Greenwashing & Claims Substantiation` node — it is one of the two most connected nodes in the graph (38 connections) and bridges eight of the other nine communities, linking academic evidence, practitioner guidance (the Gold Standard Guide), standards/regulation, and governance/accountability. Use it as your entry point, then follow the edges outward.
 
 ---
 
